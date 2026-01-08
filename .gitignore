@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environment
+.venv
+venv/
+env/
+
+# Environment Variables
+.env
+.env.local
+!env.sample
+
+# Distribution / Packaging
+*.egg-info/
+dist/
+build/
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.hypothesis/
+
+# Type Checking & Linting
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+.claude/
+.cursor/
+.cursorrules
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Project Secrets
+secrets.json
+credentials.json
+project-audit.md
+
+# Machine Learning
+models/*.pth
+models/*.pt
+models/*.h5
+models/*.pkl
+models/*.onnx
+data/*.csv
+data/*.parquet
+data/*.feather
+checkpoints/
+tensorboard_logs/
+wandb/
+
+# Working files
+docs/ML_ARCHITECTURE_EXPLAINED.md

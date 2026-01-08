@@ -1,0 +1,74 @@
+# Coverage.py configuration for Apex Trading System
+
+[run]
+# Source code to measure
+source = src
+
+# Files/directories to omit from coverage
+omit =
+    # Demo and utility scripts (not core trading logic)
+    src/demo_*.py
+    src/**/*_checker.py
+    src/*_checker.py
+    src/ml_frameworks_comparison.py
+    src/wallet_checker.py
+    src/usdc_futures_checker.py
+    src/trading/usdc_futures_checker.py
+
+    # Test files
+    tests/*
+    
+    # Virtual environment
+    .venv/*
+    */.venv/*
+    
+    # Cache directories
+    */__pycache__/*
+    */.pytest_cache/*
+
+[report]
+# Show missing lines in coverage report
+show_missing = True
+
+# Precision for coverage percentage
+precision = 1
+
+# Exclude lines from coverage
+exclude_lines =
+    # Standard pragma
+    pragma: no cover
+    
+    # Debug code
+    def __repr__
+    if self.debug
+    if settings.DEBUG
+    
+    # Defensive programming
+    raise AssertionError
+    raise NotImplementedError
+    
+    # Non-runnable code
+    if 0:
+    if False:
+    if __name__ == .__main__.:
+    
+    # Type checking
+    if TYPE_CHECKING:
+    @overload
+    
+    # Abstract methods
+    @abstractmethod
+    class .*\bProtocol\):
+    @(abc\.)?abstractmethod
+
+[html]
+# Directory for HTML coverage report
+directory = htmlcov
+
+# Title for HTML report
+title = Apex Trading System - Test Coverage
+
+[xml]
+# Output file for XML coverage report
+output = coverage.xml
+

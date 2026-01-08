@@ -1,0 +1,58 @@
+# PyTorch CUDA Index (must be first)
+--extra-index-url https://download.pytorch.org/whl/cu121
+
+# Core dependencies
+python-dotenv>=1.0.1
+
+# Trading & Data Science
+ccxt==4.4.94
+pandas==2.2.2
+numpy==1.26.4
+# ta-lib==0.4.28  # Problematic on Windows - use TA-Lib alternatives
+scikit-learn==1.5.0
+requests==2.31.0
+aiohttp==3.12.3
+
+# Machine Learning / AI with CUDA support for RTX series
+# PyTorch with CUDA 12.1 support (PRIMARY FRAMEWORK)
+torch==2.3.0+cu121
+torchvision==0.18.0+cu121
+torchaudio==2.3.0+cu121
+
+# TensorFlow (for Keras compatibility - CPU only on Windows)
+tensorflow==2.19.0
+
+# Additional ML/AI libraries
+transformers==4.40.0
+datasets==2.18.0
+accelerate==0.29.0
+optuna==3.6.0
+wandb==0.18.0
+matplotlib==3.8.4
+seaborn==0.13.2
+plotly==5.19.0
+jupyter==1.0.0
+ipykernel==6.29.5
+
+# Deep Learning frameworks
+xgboost==2.0.3
+lightgbm==4.3.0
+# catboost==1.2.2  # Problematic on Windows - removed
+
+# Technical Analysis alternatives to TA-Lib
+ta==0.11.0
+
+# Computer Vision (useful for RTX series)
+opencv-python==4.9.0.80
+pillow==10.2.0
+
+# Time series and financial analysis
+yfinance==0.2.36
+alpha-vantage==2.3.1
+# backtrader==1.9.78.123  # May have issues on Windows
+vectorbt==0.28.0
+
+# Utilities
+tqdm==4.66.4
+joblib==1.3.2
+scipy==1.12.0
