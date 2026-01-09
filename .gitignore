@@ -41,6 +41,7 @@ htmlcov/
 .claude/
 .cursor/
 .cursorrules
+CLAUDE.md
 
 # OS
 .DS_Store

@@ -6,9 +6,17 @@ It combines market analysis, strategy execution, and portfolio management.
 """
 
 import logging
+import os
 import sys
 import time
 from datetime import datetime
+from pathlib import Path
+
+# Add src directory to Python path to support running from project root
+# This allows: python -m src.trading_bot from apex/ directory
+src_dir = Path(__file__).parent
+if str(src_dir) not in sys.path:
+    sys.path.insert(0, str(src_dir))
 
 from trading.strategy_engine import TradingStrategyEngine
 

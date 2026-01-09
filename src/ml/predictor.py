@@ -28,6 +28,14 @@ class TradingPredictor:
             model_path: Path to the trained model file
             device: Device to use ('auto', 'cuda', 'cpu')
         """
+        # Resolve model path relative to project root
+        if not os.path.isabs(model_path):
+            # Get project root (parent of src/ directory)
+            current_file = os.path.abspath(__file__)
+            src_dir = os.path.dirname(os.path.dirname(current_file))
+            project_root = os.path.dirname(src_dir)
+            model_path = os.path.join(project_root, model_path)
+
         self.model_path = model_path
 
         # Set device

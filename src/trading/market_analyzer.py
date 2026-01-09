@@ -252,8 +252,9 @@ class MarketAnalyzer:
         sentiment_scores = self.analyze_market_sentiment(market_data)
 
         for data in market_data:
-            # Get historical prices (simplified - in real implementation would fetch from API)
-            historical_prices = [data.price * (1 + i * 0.01) for i in range(-20, 1)]
+            # Generate realistic historical prices using random walk
+            # In production, this would fetch real historical data from the exchange API
+            historical_prices = self._generate_price_history(data.price, length=21)
             indicators = self.calculate_technical_indicators(historical_prices)
 
             if not indicators:
